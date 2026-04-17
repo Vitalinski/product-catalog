@@ -1,75 +1,91 @@
-# Nuxt Minimal Starter
+# 🛍️ Product Catalog
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+## 📖 Overview
+**Product Catalog** is a modern web application built with **Nuxt 4**, designed to provide a smooth and efficient browsing experience for users exploring a collection of products.
 
-## Setup
+The application focuses on usability, performance, and responsive design across desktop and mobile devices.
 
-Make sure to install dependencies:
+---
 
-```bash
-# npm
-npm install
+## 🚀 Key Features
 
-# pnpm
-pnpm install
+### 📦 Product Listing with Pagination
+The main page displays a catalog of products organized using pagination.
 
-# yarn
-yarn install
+Users can easily navigate between pages using a paginator located below the product list, ensuring optimal performance and a clean UI even with large datasets.
 
-# bun
-bun install
-```
+---
 
-## Development Server
+### 🔍 Advanced Filtering System
+The application includes a powerful and flexible filtering system that allows users to refine product results based on multiple criteria:
 
-Start the development server on `http://localhost:3000`:
+- **Search by:**
+  - Name  
+  - Manufacturer  
+  - Description  
 
-```bash
-# npm
-npm run dev
+- **Category filter**
+- **Manufacturer filter**
 
-# pnpm
-pnpm dev
+- **Price range filter:**
+  - Minimum price  
+  - Maximum price  
 
-# yarn
-yarn dev
+All filters work **in combination**, allowing users to create precise queries and quickly find relevant products.
 
-# bun
-bun run dev
-```
+---
 
-## Production
+### ⚡ Smart Search Optimization (Debounce)
+To improve performance and user experience, the application uses a **debounce mechanism** for:
 
-Build the application for production:
+- Text search inputs  
+- Price range filtering  
 
-```bash
-# npm
-npm run build
+This prevents excessive filtering requests and ensures that updates occur only after the user pauses input.
 
-# pnpm
-pnpm build
+---
 
-# yarn
-yarn build
+### ❌ No Results Handling
+If the selected filters return no matching products, the user will see the message:
 
-# bun
-bun run build
-```
+> **"No products found. Try changing the filters."**
 
-Locally preview production build:
+Once filters are adjusted or cleared, the product list updates accordingly.
 
-```bash
-# npm
-npm run preview
+---
 
-# pnpm
-pnpm preview
+### 🧹 Clear All Filters (Desktop)
+On desktop devices, users have access to a **“Clear all”** button, which instantly resets all applied filters and restores the full product list.
 
-# yarn
-yarn preview
+---
 
-# bun
-bun run preview
-```
+## 📱 Responsive Design
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+### 💻 Desktop Experience
+- Full filter panel always visible  
+- “Clear all” button available  
+- Standard pagination layout  
+
+### 📲 Mobile Experience
+The application is fully optimized for mobile devices:
+
+- Filters are placed at the top inside a **collapsed accordion**  
+- Users can expand the accordion to access all filtering options  
+- The **“Clear all” button is not available** on mobile  
+- Pagination layout is adapted for smaller screens  
+
+All core functionality remains consistent with the desktop version.
+
+---
+
+## ⚠️ Error Handling (404 Page)
+The project includes a custom **404 page** to handle invalid routes.
+
+If a user navigates to a non-existent page, they are presented with a clear and user-friendly interface, allowing them to safely return to the product catalog.
+
+---
+
+## 🧾 Summary
+The **Product Catalog** project demonstrates a clean, scalable, and user-focused approach to building modern web applications with **Nuxt 4**.
+
+It combines efficient data handling, intuitive filtering, and responsive design to deliver a seamless browsing experience across all devices.
